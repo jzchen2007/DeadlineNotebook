@@ -1,0 +1,5 @@
+E:/jzchen_ddlkiller/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/DeadlineNotebook.dir
+E:/jzchen_ddlkiller/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+E:/jzchen_ddlkiller/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+E:/jzchen_ddlkiller/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/DeadlineNotebook_autogen_timestamp_deps.dir
+E:/jzchen_ddlkiller/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/DeadlineNotebook_autogen.dir
